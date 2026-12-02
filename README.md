@@ -48,7 +48,7 @@
       <p align="center"> $\tiny\color{#a93d87}{\textsf{@pt-walk-of-fame pt's noelle h.}}$
       <p align="center"> $\tiny\color{#a93c6c}{\textsf{@casinotown pt's jinx}}$
       <p align="center"> $\small\color{#a83d50}{\textsf{@pt-friendships}}$
-      <p align="center"> $\normalsize\color{#a0363e}{\textsf{@THE-TEMPEST the tempest's guinevere}}$
+      <p align="center"> $\normalsize\color{#a0363e}{\textsf{@THE-TEMPIST the tempest's guinevere}}$
       <p align="center"> $\normalsize\color{#bd3036}{\textsf{@pt-everypony common docks dweller and pt's beelzebub}}$
   </details>
 </div>
