@@ -42,7 +42,7 @@
   <details>
     <summary>$\color{#e5e1de}{\textsf{❥ titles}}$</summary>
       <p align="center"> $\normalsize\color{#514a8b}{\textsf{@FOLKTOWN pt's noelle h.}}$
-      <p align="center"> $\normalsize\color{#6d49ac}{\textsf{@title-town pt's noelle h.}}$
+      <p align="center"> $\small\color{#6d49ac}{\textsf{@title-town pt's noelle h.}}$
       <p align="center"> $\tiny\color{#834aae}{\textsf{@pt-fashion pt's noelle h.}}$
       <p align="center"> $\tiny\color{#924b9a}{\textsf{@charactersofpt pt's noelle h.}}$
       <p align="center"> $\tiny\color{#a93d87}{\textsf{@pt-walk-of-fame pt's noelle h.}}$
