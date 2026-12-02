@@ -49,7 +49,7 @@
       <p align="center"> $\normalsize\color{#a93c6c}{\textsf{@casinotown pt's jinx}}$
       <p align="center"> $\normalsize\color{#a83d50}{\textsf{@pt-friendships}}$
       <p align="center"> $\normalsize\color{#a0363e}{\textsf{@THE-TEMPEST the tempest's guinevere}}$
-      <p align="center"> $\normalsize\color{#bd3036}{\textsf{@pt-everypony common docks dweller & pt's beelzebub}}$
+      <p align="center"> $\normalsize\color{#bd3036}{\textsf{@pt-everypony common docks dweller and pt's beelzebub}}$
   </details>
 </div>
 
