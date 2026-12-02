@@ -45,11 +45,11 @@
       <p align="center"> $\normalsize\color{#6d49ac}{\textsf{@title-town pt's noelle h.}}$
       <p align="center"> $\normalsize\color{#834aae}{\textsf{@pt-fashion pt's noelle h.}}$
       <p align="center"> $\normalsize\color{#924b9a}{\textsf{@charactersofpt pt's noelle h.}}$
-      <p align="center"> $\normalsize\color{#a93d87}{\textsf{@pt-walk-of-fame pt's noelle h.}}$
+      <p align="center"> $\tiny\color{#a93d87}{\textsf{@pt-walk-of-fame pt's noelle h.}}$
       <p align="center"> $\normalsize\color{#a93c6c}{\textsf{@casinotown pt's jinx}}$
       <p align="center"> $\normalsize\color{#a83d50}{\textsf{@pt-friendships}}$
       <p align="center"> $\normalsize\color{#a0363e}{\textsf{@THE-TEMPEST the tempest's guinevere}}$
-
+      <p align="center"> $\normalsize\color{#bd3036}{\textsf{@pt-everypony common docks dweller & pt's beelzebub}}$
   </details>
 </div>
 
